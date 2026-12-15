@@ -1,3 +1,3 @@
-# Global Dynamik
+# Global Dynamic
 
-Site vitrine de Global Dynamik, intégrateur de sécurité électronique à Abidjan. Site statique (index.html + img/), déployé sur Vercel.
+Site vitrine de Global Dynamic, intégrateur de sécurité électronique à Abidjan. Site statique (index.html + img/), déployé sur Vercel.
